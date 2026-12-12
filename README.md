@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ebrahem Saeed</h1>
+<h1 align="center">Hi 👋, I'm Ibrahem Saeed</h1>
 
 <h3 align="center">
   Front-End Web Developer · CS Student · Building Modern Web Experiences
